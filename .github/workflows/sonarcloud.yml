@@ -63,7 +63,7 @@ jobs:
       # would file the results under a second, empty project.
       - name: SonarQube scan
         if: steps.token.outputs.present == 'true'
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         with:
